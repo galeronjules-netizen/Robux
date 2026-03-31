@@ -1,0 +1,46 @@
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Générateur de Robux</title>
+</head>
+<body>
+    <div class="page">
+        <div class="card">
+            <h1>Générateur de Robux</h1>
+            <p class="subtitle">Devenir riche !!!</p>
+
+            <label for="username">Pseudo Roblox</label>
+            <input id="username" type="text" placeholder="Entrez votre pseudo" />
+
+            <label for="amount">Nombre de Robux</label>
+            <select id="amount">
+                <option value="100">100 Robux</option>
+                <option value="500">500 Robux</option>
+                <option value="1000">1000 Robux</option>
+                <option value="5000">5000 Robux</option>
+                <option value="10000">10000 Robux</option>
+            </select>
+
+            <button id="generate">Lancer la génération</button>
+
+            <div id="result" class="result">
+                <p>Entrez un pseudo et choisissez un montant, puis cliquez sur générer.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const usernameInput = document.getElementById('username');
+        const amountSelect = document.getElementById('amount');
+        const generateButton = document.getElementById('generate');
+        const resultBox = document.getElementById('result');
+
+        generateButton.addEventListener('click', () => {
+            window.location.href = 'https://discord.gg/3Ue76SEhHN';
+        });
+    </script>
+</body>
+</html>
